@@ -24,6 +24,10 @@
       border-color: rgba(56, 189, 248, 0.55);
       box-shadow: 0 20px 50px rgba(56, 189, 248, 0.16), inset 0 1px 0 0 rgba(56, 189, 248, 0.28);
     }
+    .game-card.zoo:hover {
+      border-color: rgba(245, 158, 11, 0.55);
+      box-shadow: 0 20px 50px rgba(245, 158, 11, 0.16), inset 0 1px 0 0 rgba(245, 158, 11, 0.28);
+    }
     .card-glow {
       position: absolute;
       inset: -40% -20% auto -20%;
@@ -43,7 +47,7 @@
   <!-- Background Topographic Contour Canvas -->
   <canvas id="topoBgCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
 
-  <div class="relative z-10 min-h-[100dvh] flex flex-col justify-between max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+  <div class="relative z-10 min-h-[100dvh] flex flex-col justify-between max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
 
     <!-- Top Brand Header -->
     <header class="flex items-center justify-between gap-4">
@@ -51,7 +55,7 @@
         <span class="font-bitcount text-3xl sm:text-4xl font-bold tracking-tight text-white">knut.rip</span>
         <span class="hidden sm:inline-block text-xs text-white/35 tracking-[0.2em] uppercase">// ARCADE</span>
       </div>
-      <span class="text-[11px] sm:text-xs text-white/40 tracking-widest uppercase">2 GAMES LIVE</span>
+      <span class="text-[11px] sm:text-xs text-white/40 tracking-widest uppercase">3 GAMES LIVE</span>
     </header>
 
     <!-- Center Game Picker -->
@@ -63,7 +67,7 @@
         </h1>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
 
         <!-- Game 1: Wolf of Wall Street -->
         <a href="./wolf.html" class="game-card wolf glass rounded-2xl p-6 sm:p-7 flex flex-col justify-between min-h-[260px] group focus:outline-none focus:ring-2 focus:ring-[#22c55e]/60">
@@ -126,6 +130,39 @@
               <span class="px-2 py-0.5 rounded bg-white/[0.06]">CUSTOMIZER</span>
             </div>
             <span class="px-3.5 py-1.5 rounded-xl bg-[#38bdf8] text-black font-bold text-xs tracking-wider uppercase shrink-0 group-hover:bg-[#7dd3fc] transition-colors">
+              PLAY →
+            </span>
+          </div>
+        </a>
+
+        <!-- Game 3: Potent Petting Zoo -->
+        <a href="./potent-petting-zoo.html" class="game-card zoo glass rounded-2xl p-6 sm:p-7 flex flex-col justify-between min-h-[260px] group focus:outline-none focus:ring-2 focus:ring-[#f59e0b]/60">
+          <div class="card-glow" style="background: radial-gradient(circle, #f59e0b 0%, transparent 70%);"></div>
+
+          <div class="relative z-10">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-[#f59e0b]/15 border border-[#f59e0b]/40 text-[#f59e0b] font-semibold tracking-wider uppercase">
+                3D VOXEL
+              </span>
+              <span class="text-[11px] text-white/40 tracking-widest uppercase">03</span>
+            </div>
+
+            <h2 class="font-bitcount text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2.5 group-hover:text-[#f59e0b] transition-colors">
+              POTENT PETTING ZOO
+            </h2>
+
+            <p class="text-xs sm:text-sm text-white/60 leading-relaxed">
+              First-person 3D voxel sandbox. Explore brick houses with working doors and windows, build with blocks and torches, and pet cows, pigs, and sheep.
+            </p>
+          </div>
+
+          <div class="relative z-10 mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 text-[10px] text-white/45 uppercase tracking-wider">
+              <span class="px-2 py-0.5 rounded bg-white/[0.06]">3D WEBGL</span>
+              <span class="px-2 py-0.5 rounded bg-white/[0.06]">SANDBOX</span>
+              <span class="px-2 py-0.5 rounded bg-white/[0.06]">ANIMALS</span>
+            </div>
+            <span class="px-3.5 py-1.5 rounded-xl bg-[#f59e0b] text-black font-bold text-xs tracking-wider uppercase shrink-0 group-hover:bg-[#fbbf24] transition-colors">
               PLAY →
             </span>
           </div>
