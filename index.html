@@ -28,6 +28,10 @@
       border-color: rgba(245, 158, 11, 0.55);
       box-shadow: 0 20px 50px rgba(245, 158, 11, 0.16), inset 0 1px 0 0 rgba(245, 158, 11, 0.28);
     }
+    .game-card.moto:hover {
+      border-color: rgba(249, 115, 22, 0.58);
+      box-shadow: 0 20px 50px rgba(249, 115, 22, 0.18), inset 0 1px 0 0 rgba(249, 115, 22, 0.3);
+    }
     .card-glow {
       position: absolute;
       inset: -40% -20% auto -20%;
@@ -55,7 +59,7 @@
         <span class="font-bitcount text-3xl sm:text-4xl font-bold tracking-tight text-white">knut.rip</span>
         <span class="hidden sm:inline-block text-xs text-white/35 tracking-[0.2em] uppercase">// ARCADE</span>
       </div>
-      <span class="text-[11px] sm:text-xs text-white/40 tracking-widest uppercase">3 GAMES LIVE</span>
+      <span class="text-[11px] sm:text-xs text-white/40 tracking-widest uppercase">4 GAMES LIVE</span>
     </header>
 
     <!-- Center Game Picker -->
@@ -67,7 +71,7 @@
         </h1>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
 
         <!-- Game 1: Wolf of Wall Street -->
         <a href="./wolf.html" class="game-card wolf glass rounded-2xl p-6 sm:p-7 flex flex-col justify-between min-h-[260px] group focus:outline-none focus:ring-2 focus:ring-[#22c55e]/60">
@@ -163,6 +167,39 @@
               <span class="px-2 py-0.5 rounded bg-white/[0.06]">ANIMALS</span>
             </div>
             <span class="px-3.5 py-1.5 rounded-xl bg-[#f59e0b] text-black font-bold text-xs tracking-wider uppercase shrink-0 group-hover:bg-[#fbbf24] transition-colors">
+              PLAY →
+            </span>
+          </div>
+        </a>
+
+        <!-- Game 4: APEX MX -->
+        <a href="./apex-mx.html" class="game-card moto glass rounded-2xl p-6 sm:p-7 flex flex-col justify-between min-h-[260px] group focus:outline-none focus:ring-2 focus:ring-[#f97316]/60">
+          <div class="card-glow" style="background: radial-gradient(circle, #f97316 0%, transparent 70%);"></div>
+
+          <div class="relative z-10">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-[#f97316]/15 border border-[#f97316]/40 text-[#f97316] font-semibold tracking-wider uppercase">
+                2.5D MOTOCROSS
+              </span>
+              <span class="text-[11px] text-white/40 tracking-widest uppercase">04</span>
+            </div>
+
+            <h2 class="font-bitcount text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2.5 group-hover:text-[#f97316] transition-colors">
+              APEX MX
+            </h2>
+
+            <p class="text-xs sm:text-sm text-white/60 leading-relaxed">
+              2.5D motocross racing &amp; endless hills. Ride 2-strokes, 4-strokes, Talaria electric e-motos &amp; Bauhaus Pro 300 with real engine audio, ragdoll crashes, live track editor &amp; online multiplayer.
+            </p>
+          </div>
+
+          <div class="relative z-10 mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 text-[10px] text-white/45 uppercase tracking-wider">
+              <span class="px-2 py-0.5 rounded bg-white/[0.06]">ONLINE MP</span>
+              <span class="px-2 py-0.5 rounded bg-white/[0.06]">TALARIA</span>
+              <span class="px-2 py-0.5 rounded bg-white/[0.06]">EDITOR</span>
+            </div>
+            <span class="px-3.5 py-1.5 rounded-xl bg-[#f97316] text-black font-bold text-xs tracking-wider uppercase shrink-0 group-hover:bg-[#fb923c] transition-colors">
               PLAY →
             </span>
           </div>
